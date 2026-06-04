@@ -1,0 +1,28 @@
+{
+  "name": "Weather Pro - Premium Weather App",
+  "short_name": "Weather Pro",
+  "description": "A premium weather application with real-time forecasts, hourly updates, and 7-day predictions",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0f0f23",
+  "theme_color": "#667eea",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "assets/weather/clear.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/weather/partly_cloudy_day.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["weather", "utilities"],
+  "lang": "en",
+  "dir": "ltr"
+}
